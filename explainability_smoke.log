@@ -1,0 +1,65 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1798437585.286654  109376 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1798437585.546805  109376 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI AVX_VNNI_INT8 AVX_NE_CONVERT FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1798437587.711528  109376 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+W0000 00:00:1798437592.226557  109376 gpu_device.cc:2453] TensorFlow was not built with CUDA kernel binaries compatible with compute capability 12.0a. CUDA kernels will be jit-compiled from PTX, which could take 30 minutes or longer.
+=================================================================
+BRAINVITA — LOCKED MODEL EXPLAINABILITY
+Scope: Validation only | Smoke test: True
+Selected cases: 5
+category
+false_negative        1
+correct_glioma        1
+correct_meningioma    1
+correct_notumor       1
+correct_pituitary     1
+W0000 00:00:1798437592.295453  109376 gpu_device.cc:2453] TensorFlow was not built with CUDA kernel binaries compatible with compute capability 12.0a. CUDA kernels will be jit-compiled from PTX, which could take 30 minutes or longer.
+I0000 00:00:1798437592.635484  109376 gpu_device.cc:2036] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 13159 MB memory:  -> device: 0, name: NVIDIA GeForce RTX 5080 Laptop GPU, pci bus id: 0000:01:00.0, compute capability: 12.0a
+I0000 00:00:1798437596.007330  109546 cuda_dnn.cc:442] Loaded cuDNN version 92900
+Locked inference replay: PASSED; max difference 7.353790909547797e-10
+Backbone: efficientnetb0 Target activation: top_activation Shape: (None, 7, 7, 1280)
+Head: global_average_pooling2d -> dropout -> dense
+01/5 | false_negative         | graph diff=0 | PASS
+02/5 | correct_glioma         | graph diff=0 | PASS
+03/5 | correct_meningioma     | graph diff=0 | PASS
+04/5 | correct_notumor        | graph diff=0 | PASS
+05/5 | correct_pituitary      | graph diff=0 | PASS
+=================================================================
+EXPLAINABILITY AUDIT: PASSED
+{
+  "status": "PASSED",
+  "scope": "Validation",
+  "smoke_test": true,
+  "images": 5,
+  "selected_categories": {
+    "false_negative": 1,
+    "correct_glioma": 1,
+    "correct_meningioma": 1,
+    "correct_notumor": 1,
+    "correct_pituitary": 1
+  },
+  "configuration_sha256": "57250a3c55b528f9364a8fbd4160da9510e50106d92c226f562abae14b5fa8c1",
+  "model_sha256": "c615432731eacefb093186c56bdb77e15f9422ed711b33b87366015e4a22f4d4",
+  "backbone": "efficientnetb0",
+  "activation": "top_activation",
+  "replay_atol": 1e-06,
+  "gradient_graph_atol": 0.0001,
+  "max_replay_difference": 7.353790909547797e-10,
+  "max_grad_graph_difference": 0.0,
+  "graph_decision_mismatches": 0,
+  "tumor_maps_nonzero": 5,
+  "notumor_maps_nonzero": 4,
+  "subtype_maps_applicable": 3,
+  "subtype_maps_nonzero": 3,
+  "target_scores": [
+    "tumor logsumexp minus notumor logit",
+    "negative of tumor score",
+    "selected tumor logit minus logsumexp of other tumor logits"
+  ],
+  "note": "Positive coarse Grad-CAM attribution, not segmentation, clinical evidence, or validated localization. Selected validation cases are descriptive, not a performance estimate."
+}
+Reports saved to: /home/shivani_desai/brainvita/results/explainability_final/E1_Resolution/smoke_test/run_20261228_055956_663645
+Testing partition not accessed. No fitting, training or model changes.
+=================================================================

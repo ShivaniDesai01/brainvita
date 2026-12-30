@@ -1,0 +1,71 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1798379837.951037  106670 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1798379838.037993  106670 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI AVX_VNNI_INT8 AVX_NE_CONVERT FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1798379840.483935  106670 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+W0000 00:00:1798379844.639091  106670 gpu_device.cc:2453] TensorFlow was not built with CUDA kernel binaries compatible with compute capability 12.0a. CUDA kernels will be jit-compiled from PTX, which could take 30 minutes or longer.
+=================================================================
+BRAINVITA - CALIBRATED ROBUSTNESS VERIFICATION
+Model: E1_Resolution; fixed calibration; batch size: 1
+Smoke test: False Images: 977 Conditions: 12
+Original raw threshold: 0.5
+Candidate calibrated threshold: 0.4162577435084045
+Candidate equivalent raw threshold: 0.6695659309726117
+Report directory: /home/shivani_desai/brainvita/results/calibrated_robustness/E1_Resolution/full/run_20261227_135724_800696
+W0000 00:00:1798379846.177294  106670 gpu_device.cc:2453] TensorFlow was not built with CUDA kernel binaries compatible with compute capability 12.0a. CUDA kernels will be jit-compiled from PTX, which could take 30 minutes or longer.
+I0000 00:00:1798379846.651623  106670 gpu_device.cc:2036] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 13159 MB memory:  -> device: 0, name: NVIDIA GeForce RTX 5080 Laptop GPU, pci bus id: 0000:01:00.0, compute capability: 12.0a
+R0_Baseline input SHA256: df6193ec780b861d7596611165b5d3ca3e161da2c8f71e9b48947f6b0720efe4
+I0000 00:00:1798379858.459630  106836 cuda_dnn.cc:442] Loaded cuDNN version 92900
+BASELINE VERIFICATION: PASSED {'images': 977, 'raw_max_abs_difference': 1.9213704294251954e-08, 'calibrated_max_abs_difference': 1.591280274215734e-08, 'original_binary_mismatches': 0, 'original_multiclass_mismatches': 0, 'calibrated_binary_mismatches': 0, 'calibrated_class_mismatches': 0, 'absolute_tolerance': 1e-06, 'pass_': True}
+R0_Baseline               original FN= 5 FP=18 candidate FN= 5 FP=15 new FN= 0 recovered FP= 3 time=26.5s
+R1_Mild_Blur input SHA256: ce67332d25c04501ddd025949712c8b3eefeb2832be78b3dc4114db013106584
+R1_Mild_Blur              original FN= 5 FP=14 candidate FN= 7 FP=11 new FN= 2 recovered FP= 3 time=19.3s
+R2_Moderate_Blur input SHA256: fd51bfa0125941d70d3d99d8b6bec10d21480169121d74a85355eea5b9efa5c5
+R2_Moderate_Blur          original FN= 6 FP=11 candidate FN= 9 FP=10 new FN= 3 recovered FP= 1 time=18.2s
+R3_Low_Brightness input SHA256: bc4f5ceb0da4a114936f8cdc5271b6c67c2fc0972904f808b6537b1c612a016d
+R3_Low_Brightness         original FN= 5 FP=19 candidate FN= 6 FP=19 new FN= 1 recovered FP= 0 time=17.5s
+R4_High_Brightness input SHA256: 6d7bdb43dc06e78e0f214bef97b265dcaea745fea8c6134901183b0b86df9a86
+R4_High_Brightness        original FN= 5 FP=16 candidate FN= 6 FP=14 new FN= 1 recovered FP= 2 time=17.2s
+R5_Low_Contrast input SHA256: b80bab4d881984eb95b4dda653cc648e84aa49a27891f3ae80bd4210a3c4259a
+R5_Low_Contrast           original FN= 6 FP=18 candidate FN= 8 FP=17 new FN= 2 recovered FP= 1 time=18.6s
+R6_High_Contrast input SHA256: 4b80fa44cc45302bc282982ea33eb5159e13724c76b5f9cea53505dfaa5d40af
+R6_High_Contrast          original FN= 5 FP=14 candidate FN= 7 FP=12 new FN= 2 recovered FP= 2 time=20.1s
+R7_Gaussian_Noise input SHA256: 998e3354ecdf3ee5b968205fe3b6c2ff3f9e7e12af6b53a025597981d2341105
+R7_Gaussian_Noise         original FN= 4 FP=20 candidate FN= 5 FP=18 new FN= 1 recovered FP= 2 time=28.5s
+R8_Low_Resolution input SHA256: 8c62b61c8e06786e8e96e99ffef711083cd863105393cad83cb46e770ce6a5dd
+R8_Low_Resolution         original FN= 7 FP=11 candidate FN= 9 FP=11 new FN= 2 recovered FP= 0 time=17.0s
+R9_JPEG_Compression input SHA256: 06fee7b0e9ff6dc1aee6d8a5742895cb36f31baf48f2e8ee1fcc47b9f28a5623
+R9_JPEG_Compression       original FN= 6 FP=16 candidate FN=11 FP=13 new FN= 5 recovered FP= 3 time=16.8s
+R10_Border_Masking input SHA256: b29c13490ab48563f745b963edd8f25a70a94252a6ffd6b59de069fe84103aa2
+R10_Border_Masking        original FN= 6 FP=11 candidate FN= 7 FP= 6 new FN= 1 recovered FP= 5 time=16.1s
+R11_Combined input SHA256: dbd0dd7c3f190dd53a1ea38315997a0e3849f46131f1d965de294671d1b96022
+R11_Combined              original FN= 4 FP=18 candidate FN= 5 FP=17 new FN= 1 recovered FP= 1 time=26.0s
+
+PAIRED THRESHOLD COMPARISON
+          condition  new_fn  recovered_fn  new_fp  recovered_fp
+        R0_Baseline       0             0       0             3
+       R1_Mild_Blur       2             0       0             3
+   R2_Moderate_Blur       3             0       0             1
+  R3_Low_Brightness       1             0       0             0
+ R4_High_Brightness       1             0       0             2
+    R5_Low_Contrast       2             0       0             1
+   R6_High_Contrast       2             0       0             2
+  R7_Gaussian_Noise       1             0       0             2
+  R8_Low_Resolution       2             0       0             0
+R9_JPEG_Compression       5             0       0             3
+ R10_Border_Masking       1             0       0             5
+       R11_Combined       1             0       0             1
+
+ROBUSTNESS SUMMARY
+              policy  clean_fn  clean_fp  mean_perturbed_sensitivity  worst_perturbed_sensitivity  mean_perturbed_specificity  worst_perturbed_specificity  mean_perturbed_binary_ba  mean_perturbed_thresholded_multiclass_ba  worst_perturbed_fn  worst_perturbed_fp  mean_perturbed_brier  mean_perturbed_binary_ece  unique_tumor_images_ever_missed  fn_events_all_conditions
+    Original_raw_0.5         5        18                    0.992632                     0.990385                    0.938664                     0.919679                  0.965648                                  0.931917                   7                  20              0.017550                   0.016419                                9                        64
+Calibrated_candidate         5        15                    0.990010                     0.984890                    0.945966                     0.923695                  0.967988                                  0.931927                  11                  19              0.016127                   0.011815                               14                        85
+
+Status: COMPLETE_REVIEW_REQUIRED
+Additional FN events (candidate vs original): 21
+Unique additional FN images: 8
+Recovered FP events (candidate vs original): 23
+Reports saved to: /home/shivani_desai/brainvita/results/calibrated_robustness/E1_Resolution/full/run_20261227_135724_800696
+Testing partition not accessed. No training, fitting or threshold changes.
+=================================================================

@@ -1,0 +1,90 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1798437697.621112  109847 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1798437697.663930  109847 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI AVX_VNNI_INT8 AVX_NE_CONVERT FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1798437699.311857  109847 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+W0000 00:00:1798437702.552283  109847 gpu_device.cc:2453] TensorFlow was not built with CUDA kernel binaries compatible with compute capability 12.0a. CUDA kernels will be jit-compiled from PTX, which could take 30 minutes or longer.
+=================================================================
+BRAINVITA — LOCKED MODEL EXPLAINABILITY
+Scope: Validation only | Smoke test: False
+Selected cases: 26
+category
+false_negative        5
+false_positive        5
+subtype_error         4
+correct_glioma        3
+correct_meningioma    3
+correct_notumor       3
+correct_pituitary     3
+W0000 00:00:1798437702.674876  109847 gpu_device.cc:2453] TensorFlow was not built with CUDA kernel binaries compatible with compute capability 12.0a. CUDA kernels will be jit-compiled from PTX, which could take 30 minutes or longer.
+I0000 00:00:1798437702.893846  109847 gpu_device.cc:2036] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 13159 MB memory:  -> device: 0, name: NVIDIA GeForce RTX 5080 Laptop GPU, pci bus id: 0000:01:00.0, compute capability: 12.0a
+I0000 00:00:1798437707.361280  110002 cuda_dnn.cc:442] Loaded cuDNN version 92900
+Locked inference replay: PASSED; max difference 8.52591985900375e-09
+Backbone: efficientnetb0 Target activation: top_activation Shape: (None, 7, 7, 1280)
+Head: global_average_pooling2d -> dropout -> dense
+01/26 | false_negative         | graph diff=0 | PASS
+02/26 | false_negative         | graph diff=0 | PASS
+03/26 | false_negative         | graph diff=0 | PASS
+04/26 | false_negative         | graph diff=0 | PASS
+05/26 | false_negative         | graph diff=0 | PASS
+06/26 | correct_glioma         | graph diff=0 | PASS
+07/26 | correct_glioma         | graph diff=0 | PASS
+08/26 | correct_glioma         | graph diff=0 | PASS
+09/26 | correct_meningioma     | graph diff=0 | PASS
+10/26 | correct_meningioma     | graph diff=0 | PASS
+11/26 | correct_meningioma     | graph diff=0 | PASS
+12/26 | correct_notumor        | graph diff=0 | PASS
+13/26 | correct_notumor        | graph diff=0 | PASS
+14/26 | correct_notumor        | graph diff=0 | PASS
+15/26 | correct_pituitary      | graph diff=0 | PASS
+16/26 | correct_pituitary      | graph diff=0 | PASS
+17/26 | correct_pituitary      | graph diff=0 | PASS
+18/26 | false_positive         | graph diff=0 | PASS
+19/26 | false_positive         | graph diff=0 | PASS
+20/26 | false_positive         | graph diff=0 | PASS
+21/26 | false_positive         | graph diff=0 | PASS
+22/26 | false_positive         | graph diff=0 | PASS
+23/26 | subtype_error          | graph diff=0 | PASS
+24/26 | subtype_error          | graph diff=0 | PASS
+25/26 | subtype_error          | graph diff=0 | PASS
+26/26 | subtype_error          | graph diff=0 | PASS
+=================================================================
+EXPLAINABILITY AUDIT: PASSED
+{
+  "status": "PASSED",
+  "scope": "Validation",
+  "smoke_test": false,
+  "images": 26,
+  "selected_categories": {
+    "false_negative": 5,
+    "false_positive": 5,
+    "subtype_error": 4,
+    "correct_glioma": 3,
+    "correct_meningioma": 3,
+    "correct_notumor": 3,
+    "correct_pituitary": 3
+  },
+  "configuration_sha256": "57250a3c55b528f9364a8fbd4160da9510e50106d92c226f562abae14b5fa8c1",
+  "model_sha256": "c615432731eacefb093186c56bdb77e15f9422ed711b33b87366015e4a22f4d4",
+  "backbone": "efficientnetb0",
+  "activation": "top_activation",
+  "replay_atol": 1e-06,
+  "gradient_graph_atol": 0.0001,
+  "max_replay_difference": 8.52591985900375e-09,
+  "max_grad_graph_difference": 0.0,
+  "graph_decision_mismatches": 0,
+  "tumor_maps_nonzero": 26,
+  "notumor_maps_nonzero": 24,
+  "subtype_maps_applicable": 18,
+  "subtype_maps_nonzero": 18,
+  "target_scores": [
+    "tumor logsumexp minus notumor logit",
+    "negative of tumor score",
+    "selected tumor logit minus logsumexp of other tumor logits"
+  ],
+  "note": "Positive coarse Grad-CAM attribution, not segmentation, clinical evidence, or validated localization. Selected validation cases are descriptive, not a performance estimate."
+}
+Reports saved to: /home/shivani_desai/brainvita/results/explainability_final/E1_Resolution/full/run_20261228_060148_100437
+Testing partition not accessed. No fitting, training or model changes.
+=================================================================

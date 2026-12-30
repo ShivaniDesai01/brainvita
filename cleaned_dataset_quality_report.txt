@@ -1,0 +1,1620 @@
+BRAINVITA DATASET QUALITY REPORT
+
+Total images: 7200
+Valid images: 7200
+Corrupted images: 0
+Duplicate groups: 277
+Leakage groups: 111
+Label conflicts: 0
+
+CORRUPTED IMAGES
+
+DUPLICATE IMAGE GROUPS
+
+Group 1
+('Training', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\glioma\\Tr-gl_1057.jpg')
+('Testing', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\glioma\\Te-gl_311.jpg')
+
+Group 2
+('Training', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\glioma\\Tr-gl_1271.jpg')
+('Testing', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\glioma\\Te-gl_169.jpg')
+
+Group 3
+('Training', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\glioma\\Tr-gl_361.jpg')
+('Testing', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\glioma\\Te-gl_299.jpg')
+('Testing', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\glioma\\Te-gl_364.jpg')
+
+Group 4
+('Training', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\glioma\\Tr-gl_420.jpg')
+('Testing', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\glioma\\Te-gl_233.jpg')
+
+Group 5
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-aug-me_89.jpg')
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_889.jpg')
+
+Group 6
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-aug-me_90.jpg')
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1242.jpg')
+
+Group 7
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-aug-me_91.jpg')
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_245.jpg')
+
+Group 8
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-aug-me_92.jpg')
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_268.jpg')
+
+Group 9
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-aug-me_94.jpg')
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_824.jpg')
+
+Group 10
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-aug-me_95.jpg')
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1295.jpg')
+
+Group 11
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-aug-me_97.jpg')
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_532.jpg')
+
+Group 12
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-aug-me_98.jpg')
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1274.jpg')
+
+Group 13
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1044.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_157.jpg')
+
+Group 14
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1057.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_270.jpg')
+
+Group 15
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1069.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_2.jpg')
+
+Group 16
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1083.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_5.jpg')
+
+Group 17
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_109.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_30.jpg')
+
+Group 18
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1091.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_95.jpg')
+
+Group 19
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1094.jpg')
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_219.jpg')
+
+Group 20
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_110.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_174.jpg')
+
+Group 21
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1101.jpg')
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_836.jpg')
+
+Group 22
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1110.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_42.jpg')
+
+Group 23
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1112.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_165.jpg')
+
+Group 24
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1121.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_86.jpg')
+
+Group 25
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1122.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_159.jpg')
+
+Group 26
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1146.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_241.jpg')
+
+Group 27
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1163.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_274.jpg')
+
+Group 28
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1166.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_31.jpg')
+
+Group 29
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1168.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_71.jpg')
+
+Group 30
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1194.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_158.jpg')
+
+Group 31
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1198.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_66.jpg')
+
+Group 32
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1225.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_39.jpg')
+
+Group 33
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1249.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_266.jpg')
+
+Group 34
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_126.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_265.jpg')
+
+Group 35
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1262.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_207.jpg')
+
+Group 36
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1286.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_4.jpg')
+
+Group 37
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1289.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_285.jpg')
+
+Group 38
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1290.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_37.jpg')
+
+Group 39
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_131.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_93.jpg')
+
+Group 40
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_145.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_296.jpg')
+
+Group 41
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_154.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_52.jpg')
+
+Group 42
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_158.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_231.jpg')
+
+Group 43
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_167.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_276.jpg')
+
+Group 44
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_19.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_184.jpg')
+
+Group 45
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_200.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_54.jpg')
+
+Group 46
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_205.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_232.jpg')
+
+Group 47
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_238.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_230.jpg')
+
+Group 48
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_239.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_167.jpg')
+
+Group 49
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_3.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_195.jpg')
+
+Group 50
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_330.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_216.jpg')
+
+Group 51
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_331.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_18.jpg')
+
+Group 52
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_339.jpg')
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_534.jpg')
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_86.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_116.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_235.jpg')
+
+Group 53
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_36.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_1.jpg')
+
+Group 54
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_373.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_20.jpg')
+
+Group 55
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_404.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_101.jpg')
+
+Group 56
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_421.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_208.jpg')
+
+Group 57
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_424.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_49.jpg')
+
+Group 58
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_432.jpg')
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_561.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_179.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_198.jpg')
+
+Group 59
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_437.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_197.jpg')
+
+Group 60
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_450.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_251.jpg')
+
+Group 61
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_453.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_171.jpg')
+
+Group 62
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_458.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_96.jpg')
+
+Group 63
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_465.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_202.jpg')
+
+Group 64
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_468.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_50.jpg')
+
+Group 65
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_472.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_190.jpg')
+
+Group 66
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_479.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_278.jpg')
+
+Group 67
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_486.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_8.jpg')
+
+Group 68
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_489.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_213.jpg')
+
+Group 69
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_497.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_228.jpg')
+
+Group 70
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_50.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_277.jpg')
+
+Group 71
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_52.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_187.jpg')
+
+Group 72
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_530.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_105.jpg')
+
+Group 73
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_543.jpg')
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_726.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_252.jpg')
+
+Group 74
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_553.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_259.jpg')
+
+Group 75
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_557.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_138.jpg')
+
+Group 76
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_583.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_82.jpg')
+
+Group 77
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_597.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_290.jpg')
+
+Group 78
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_616.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_180.jpg')
+
+Group 79
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_639.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_214.jpg')
+
+Group 80
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_661.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_205.jpg')
+
+Group 81
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_666.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_137.jpg')
+
+Group 82
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_678.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_62.jpg')
+
+Group 83
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_684.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_29.jpg')
+
+Group 84
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_688.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_229.jpg')
+
+Group 85
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_706.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_121.jpg')
+
+Group 86
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_714.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_61.jpg')
+
+Group 87
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_715.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_9.jpg')
+
+Group 88
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_717.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_75.jpg')
+
+Group 89
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_737.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_175.jpg')
+
+Group 90
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_740.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_81.jpg')
+
+Group 91
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_753.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_206.jpg')
+
+Group 92
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_758.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_162.jpg')
+
+Group 93
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_760.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_234.jpg')
+
+Group 94
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_771.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_19.jpg')
+
+Group 95
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_776.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_253.jpg')
+
+Group 96
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_799.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_293.jpg')
+
+Group 97
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_845.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_126.jpg')
+
+Group 98
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_846.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_117.jpg')
+
+Group 99
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_865.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_111.jpg')
+
+Group 100
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_877.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_109.jpg')
+
+Group 101
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_880.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_243.jpg')
+
+Group 102
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_897.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_279.jpg')
+
+Group 103
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_905.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_83.jpg')
+
+Group 104
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_920.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_219.jpg')
+
+Group 105
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_946.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_94.jpg')
+
+Group 106
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_954.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_280.jpg')
+
+Group 107
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_957.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_156.jpg')
+
+Group 108
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_960.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_149.jpg')
+
+Group 109
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_962.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_113.jpg')
+
+Group 110
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_965.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_223.jpg')
+
+Group 111
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_980.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_288.jpg')
+
+Group 112
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_99.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_26.jpg')
+
+Group 113
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1000.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_105.jpg')
+
+Group 114
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1004.jpg')
+('Testing', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\notumor\\Te-no_194.jpg')
+
+Group 115
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1015.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1339.jpg')
+
+Group 116
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1016.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_819.jpg')
+
+Group 117
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1021.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_503.jpg')
+
+Group 118
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1023.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_400.jpg')
+
+Group 119
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1039.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1385.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_600.jpg')
+
+Group 120
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1046.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_454.jpg')
+
+Group 121
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1051.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1158.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_330.jpg')
+
+Group 122
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1061.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1134.jpg')
+
+Group 123
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1062.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_109.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1183.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_371.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_5.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_693.jpg')
+
+Group 124
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1063.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_864.jpg')
+
+Group 125
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1070.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_412.jpg')
+
+Group 126
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1077.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1400.jpg')
+
+Group 127
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1079.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_129.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_62.jpg')
+
+Group 128
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1083.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_217.jpg')
+
+Group 129
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1085.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_692.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_767.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_98.jpg')
+
+Group 130
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1095.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_69.jpg')
+
+Group 131
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1096.jpg')
+('Testing', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\notumor\\Te-no_77.jpg')
+
+Group 132
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1105.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_569.jpg')
+
+Group 133
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1109.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1380.jpg')
+
+Group 134
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_112.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1178.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1265.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_308.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_494.jpg')
+
+Group 135
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1126.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_564.jpg')
+
+Group 136
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1140.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_749.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_931.jpg')
+
+Group 137
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1145.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1234.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_430.jpg')
+
+Group 138
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_115.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1188.jpg')
+
+Group 139
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1154.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1235.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1360.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_854.jpg')
+
+Group 140
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_116.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_121.jpg')
+
+Group 141
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1169.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_594.jpg')
+
+Group 142
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1179.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1320.jpg')
+
+Group 143
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1180.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_677.jpg')
+
+Group 144
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1187.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_420.jpg')
+
+Group 145
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1190.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_44.jpg')
+
+Group 146
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1194.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1253.jpg')
+
+Group 147
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1203.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_154.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_725.jpg')
+
+Group 148
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1205.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_639.jpg')
+
+Group 149
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1208.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_410.jpg')
+
+Group 150
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1240.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_990.jpg')
+
+Group 151
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1244.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1392.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_781.jpg')
+
+Group 152
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1245.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_133.jpg')
+
+Group 153
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1261.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_606.jpg')
+
+Group 154
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1267.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_380.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_387.jpg')
+
+Group 155
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1274.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_911.jpg')
+
+Group 156
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1281.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_550.jpg')
+
+Group 157
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1288.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_831.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_863.jpg')
+
+Group 158
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1289.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_156.jpg')
+
+Group 159
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1290.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_281.jpg')
+
+Group 160
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1291.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_490.jpg')
+
+Group 161
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1295.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_275.jpg')
+
+Group 162
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1302.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_341.jpg')
+
+Group 163
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1309.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_699.jpg')
+
+Group 164
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1316.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_475.jpg')
+
+Group 165
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1319.jpg')
+('Testing', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\notumor\\Te-no_92.jpg')
+
+Group 166
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1326.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_411.jpg')
+
+Group 167
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1330.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_825.jpg')
+
+Group 168
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1333.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_273.jpg')
+
+Group 169
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1334.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_235.jpg')
+
+Group 170
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1336.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_165.jpg')
+
+Group 171
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_134.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_255.jpg')
+
+Group 172
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1346.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_889.jpg')
+
+Group 173
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1374.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_840.jpg')
+
+Group 174
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1378.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_534.jpg')
+
+Group 175
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1379.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_810.jpg')
+
+Group 176
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_138.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1383.jpg')
+
+Group 177
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1390.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_565.jpg')
+
+Group 178
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1393.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_642.jpg')
+
+Group 179
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1395.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_17.jpg')
+
+Group 180
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1397.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_660.jpg')
+
+Group 181
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1398.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_516.jpg')
+
+Group 182
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_14.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_48.jpg')
+
+Group 183
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_147.jpg')
+('Testing', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\notumor\\Te-no_167.jpg')
+
+Group 184
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_168.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_230.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_738.jpg')
+
+Group 185
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_194.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_219.jpg')
+
+Group 186
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_224.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_232.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_29.jpg')
+
+Group 187
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_247.jpg')
+('Testing', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\notumor\\Te-no_150.jpg')
+
+Group 188
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_250.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_472.jpg')
+
+Group 189
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_280.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_448.jpg')
+
+Group 190
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_292.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_846.jpg')
+
+Group 191
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_293.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_60.jpg')
+
+Group 192
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_3.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_747.jpg')
+
+Group 193
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_304.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_916.jpg')
+
+Group 194
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_315.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_8.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_935.jpg')
+
+Group 195
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_349.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_779.jpg')
+
+Group 196
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_356.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_463.jpg')
+
+Group 197
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_362.jpg')
+('Testing', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\notumor\\Te-no_365.jpg')
+
+Group 198
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_388.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_636.jpg')
+
+Group 199
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_40.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_581.jpg')
+
+Group 200
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_421.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_582.jpg')
+
+Group 201
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_423.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_63.jpg')
+
+Group 202
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_43.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_963.jpg')
+
+Group 203
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_433.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_492.jpg')
+
+Group 204
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_435.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_755.jpg')
+
+Group 205
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_447.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_720.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_839.jpg')
+
+Group 206
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_455.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_866.jpg')
+
+Group 207
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_473.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_778.jpg')
+
+Group 208
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_486.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_920.jpg')
+
+Group 209
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_493.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_664.jpg')
+
+Group 210
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_499.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_734.jpg')
+
+Group 211
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_518.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_92.jpg')
+
+Group 212
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_524.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_617.jpg')
+
+Group 213
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_539.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_543.jpg')
+
+Group 214
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_540.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_753.jpg')
+
+Group 215
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_56.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_73.jpg')
+
+Group 216
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_577.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_764.jpg')
+
+Group 217
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_58.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_906.jpg')
+
+Group 218
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_588.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_989.jpg')
+
+Group 219
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_638.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_93.jpg')
+
+Group 220
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_649.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_817.jpg')
+
+Group 221
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_673.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_995.jpg')
+
+Group 222
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_698.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_930.jpg')
+
+Group 223
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_721.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_81.jpg')
+
+Group 224
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_750.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_843.jpg')
+
+Group 225
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_760.jpg')
+('Testing', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\notumor\\Te-no_315.jpg')
+
+Group 226
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_766.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_967.jpg')
+
+Group 227
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_813.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_946.jpg')
+
+Group 228
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_832.jpg')
+('Testing', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\notumor\\Te-no_121.jpg')
+
+Group 229
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_880.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_918.jpg')
+
+Group 230
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_933.jpg')
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_969.jpg')
+
+Group 231
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_970.jpg')
+('Testing', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\notumor\\Te-no_159.jpg')
+
+Group 232
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_1023.jpg')
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_1071.jpg')
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_1207.jpg')
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_991.jpg')
+
+Group 233
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_1098.jpg')
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_1155.jpg')
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_1380.jpg')
+
+Group 234
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_1122.jpg')
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_1196.jpg')
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_943.jpg')
+
+Group 235
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_1133.jpg')
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_1320.jpg')
+
+Group 236
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_1154.jpg')
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_1211.jpg')
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_1339.jpg')
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_160.jpg')
+
+Group 237
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_1181.jpg')
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_668.jpg')
+
+Group 238
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_1187.jpg')
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_384.jpg')
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_863.jpg')
+
+Group 239
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_120.jpg')
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_763.jpg')
+
+Group 240
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_1209.jpg')
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_1352.jpg')
+
+Group 241
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_1252.jpg')
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_461.jpg')
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_528.jpg')
+
+Group 242
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_1309.jpg')
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_261.jpg')
+
+Group 243
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_132.jpg')
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_564.jpg')
+
+Group 244
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_1323.jpg')
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_984.jpg')
+
+Group 245
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_1399.jpg')
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_195.jpg')
+
+Group 246
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_163.jpg')
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_504.jpg')
+
+Group 247
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_17.jpg')
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_306.jpg')
+
+Group 248
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_193.jpg')
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_812.jpg')
+
+Group 249
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_206.jpg')
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_405.jpg')
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_634.jpg')
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_928.jpg')
+
+Group 250
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_221.jpg')
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_430.jpg')
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_883.jpg')
+
+Group 251
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_246.jpg')
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_698.jpg')
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_969.jpg')
+
+Group 252
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_285.jpg')
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_962.jpg')
+
+Group 253
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_286.jpg')
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_397.jpg')
+
+Group 254
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_311.jpg')
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_320.jpg')
+
+Group 255
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_356.jpg')
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_759.jpg')
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_77.jpg')
+
+Group 256
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_396.jpg')
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_476.jpg')
+
+Group 257
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_410.jpg')
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_515.jpg')
+
+Group 258
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_464.jpg')
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_75.jpg')
+
+Group 259
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_542.jpg')
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_857.jpg')
+
+Group 260
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_805.jpg')
+('Training', 'pituitary', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\pituitary\\Tr-pi_878.jpg')
+
+Group 261
+('Testing', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\glioma\\Te-gl_129.jpg')
+('Testing', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\glioma\\Te-gl_303.jpg')
+
+Group 262
+('Testing', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\glioma\\Te-gl_140.jpg')
+('Testing', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\glioma\\Te-gl_238.jpg')
+
+Group 263
+('Testing', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\glioma\\Te-gl_143.jpg')
+('Testing', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\glioma\\Te-gl_72.jpg')
+
+Group 264
+('Testing', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\glioma\\Te-gl_144.jpg')
+('Testing', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\glioma\\Te-gl_59.jpg')
+
+Group 265
+('Testing', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\glioma\\Te-gl_162.jpg')
+('Testing', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\glioma\\Te-gl_359.jpg')
+
+Group 266
+('Testing', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\glioma\\Te-gl_166.jpg')
+('Testing', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\glioma\\Te-gl_278.jpg')
+
+Group 267
+('Testing', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\glioma\\Te-gl_170.jpg')
+('Testing', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\glioma\\Te-gl_178.jpg')
+
+Group 268
+('Testing', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\glioma\\Te-gl_171.jpg')
+('Testing', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\glioma\\Te-gl_228.jpg')
+
+Group 269
+('Testing', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\glioma\\Te-gl_177.jpg')
+('Testing', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\glioma\\Te-gl_36.jpg')
+
+Group 270
+('Testing', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\glioma\\Te-gl_204.jpg')
+('Testing', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\glioma\\Te-gl_259.jpg')
+
+Group 271
+('Testing', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\glioma\\Te-gl_212.jpg')
+('Testing', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\glioma\\Te-gl_272.jpg')
+('Testing', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\glioma\\Te-gl_338.jpg')
+
+Group 272
+('Testing', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\glioma\\Te-gl_216.jpg')
+('Testing', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\glioma\\Te-gl_225.jpg')
+
+Group 273
+('Testing', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\glioma\\Te-gl_253.jpg')
+('Testing', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\glioma\\Te-gl_85.jpg')
+
+Group 274
+('Testing', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\glioma\\Te-gl_270.jpg')
+('Testing', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\glioma\\Te-gl_29.jpg')
+
+Group 275
+('Testing', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\glioma\\Te-gl_32.jpg')
+('Testing', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\glioma\\Te-gl_389.jpg')
+
+Group 276
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_182.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_45.jpg')
+
+Group 277
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_295.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_70.jpg')
+
+TRAINING-TESTING LEAKAGE
+
+Leakage group:
+('Training', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\glioma\\Tr-gl_1057.jpg')
+('Testing', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\glioma\\Te-gl_311.jpg')
+
+Leakage group:
+('Training', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\glioma\\Tr-gl_1271.jpg')
+('Testing', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\glioma\\Te-gl_169.jpg')
+
+Leakage group:
+('Training', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\glioma\\Tr-gl_361.jpg')
+('Testing', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\glioma\\Te-gl_299.jpg')
+('Testing', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\glioma\\Te-gl_364.jpg')
+
+Leakage group:
+('Training', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\glioma\\Tr-gl_420.jpg')
+('Testing', 'glioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\glioma\\Te-gl_233.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1044.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_157.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1057.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_270.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1069.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_2.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1083.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_5.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_109.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_30.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1091.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_95.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_110.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_174.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1110.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_42.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1112.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_165.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1121.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_86.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1122.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_159.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1146.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_241.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1163.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_274.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1166.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_31.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1168.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_71.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1194.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_158.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1198.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_66.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1225.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_39.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1249.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_266.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_126.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_265.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1262.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_207.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1286.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_4.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1289.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_285.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_1290.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_37.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_131.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_93.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_145.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_296.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_154.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_52.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_158.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_231.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_167.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_276.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_19.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_184.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_200.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_54.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_205.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_232.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_238.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_230.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_239.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_167.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_3.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_195.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_330.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_216.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_331.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_18.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_339.jpg')
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_534.jpg')
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_86.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_116.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_235.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_36.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_1.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_373.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_20.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_404.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_101.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_421.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_208.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_424.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_49.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_432.jpg')
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_561.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_179.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_198.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_437.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_197.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_450.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_251.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_453.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_171.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_458.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_96.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_465.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_202.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_468.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_50.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_472.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_190.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_479.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_278.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_486.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_8.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_489.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_213.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_497.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_228.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_50.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_277.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_52.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_187.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_530.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_105.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_543.jpg')
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_726.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_252.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_553.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_259.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_557.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_138.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_583.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_82.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_597.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_290.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_616.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_180.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_639.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_214.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_661.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_205.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_666.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_137.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_678.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_62.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_684.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_29.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_688.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_229.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_706.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_121.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_714.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_61.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_715.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_9.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_717.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_75.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_737.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_175.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_740.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_81.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_753.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_206.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_758.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_162.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_760.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_234.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_771.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_19.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_776.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_253.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_799.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_293.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_845.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_126.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_846.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_117.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_865.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_111.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_877.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_109.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_880.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_243.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_897.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_279.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_905.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_83.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_920.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_219.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_946.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_94.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_954.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_280.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_957.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_156.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_960.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_149.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_962.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_113.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_965.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_223.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_980.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_288.jpg')
+
+Leakage group:
+('Training', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\meningioma\\Tr-me_99.jpg')
+('Testing', 'meningioma', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\meningioma\\Te-me_26.jpg')
+
+Leakage group:
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1004.jpg')
+('Testing', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\notumor\\Te-no_194.jpg')
+
+Leakage group:
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1096.jpg')
+('Testing', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\notumor\\Te-no_77.jpg')
+
+Leakage group:
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_1319.jpg')
+('Testing', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\notumor\\Te-no_92.jpg')
+
+Leakage group:
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_147.jpg')
+('Testing', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\notumor\\Te-no_167.jpg')
+
+Leakage group:
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_247.jpg')
+('Testing', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\notumor\\Te-no_150.jpg')
+
+Leakage group:
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_362.jpg')
+('Testing', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\notumor\\Te-no_365.jpg')
+
+Leakage group:
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_760.jpg')
+('Testing', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\notumor\\Te-no_315.jpg')
+
+Leakage group:
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_832.jpg')
+('Testing', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\notumor\\Te-no_121.jpg')
+
+Leakage group:
+('Training', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Training\\notumor\\Tr-no_970.jpg')
+('Testing', 'notumor', 'C:\\Users\\Shivani DesaI\\brainvita\\dataset\\Testing\\notumor\\Te-no_159.jpg')
+
+CONFLICTING LABELS

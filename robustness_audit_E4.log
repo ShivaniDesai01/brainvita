@@ -1,0 +1,243 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797683759.345943   17580 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797683759.396190   17580 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI AVX_VNNI_INT8 AVX_NE_CONVERT FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797683760.983994   17580 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+W0000 00:00:1797683765.262057   17580 gpu_device.cc:2453] TensorFlow was not built with CUDA kernel binaries compatible with compute capability 12.0a. CUDA kernels will be jit-compiled from PTX, which could take 30 minutes or longer.
+============================================================
+BRAINVITA - CNN Robustness Audit
+============================================================
+GPU: [PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]
+Smoke test: False
+
+============================================================
+P1_Resize
+============================================================
+W0000 00:00:1797683765.345232   17580 gpu_device.cc:2453] TensorFlow was not built with CUDA kernel binaries compatible with compute capability 12.0a. CUDA kernels will be jit-compiled from PTX, which could take 30 minutes or longer.
+I0000 00:00:1797683765.895149   17580 gpu_device.cc:2036] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 13159 MB memory:  -> device: 0, name: NVIDIA GeForce RTX 5080 Laptop GPU, pci bus id: 0000:01:00.0, compute capability: 12.0a
+I0000 00:00:1797683773.322685   17757 cuda_dnn.cc:442] Loaded cuDNN version 92900
+Baseline mean probability difference: 2.5237014069000006e-09
+Baseline maximum probability difference: 2.9785919175573383e-08
+
+============================================================
+DETAILED BASELINE DIAGNOSTICS
+============================================================
+Pipeline: P1_Resize
+Total images: 977
+Probability verification: True
+Probability values outside tolerance: 0
+Images outside tolerance: 0
+Multiclass prediction mismatches: 0
+Binary prediction mismatches: 0
+Mean absolute difference: 2.5237014069000006e-09
+Median absolute difference: 2.3690805515800585e-12
+95th percentile: 1.9209289603416835e-08
+99th percentile: 2.788937376485556e-08
+Maximum absolute difference: 2.9785919175573383e-08
+Model compute dtype: float32
+Global precision policy: <DTypePolicy "float32">
+
+BASELINE METRICS
+multiclass_accuracy: 0.9303991811668373
+multiclass_balanced_accuracy: 0.9286533007852915
+multiclass_macro_f1: 0.928165354848511
+binary_accuracy: 0.9795291709314228
+binary_balanced_accuracy: 0.9677666710799241
+binary_macro_f1: 0.9727612356417976
+binary_roc_auc: 0.9974844432675758
+sensitivity: 0.9917582417582418
+specificity: 0.9437751004016064
+false_negatives: 6
+false_positives: 14
+recall_glioma: 0.9051383399209486
+recall_meningioma: 0.892018779342723
+recall_notumor: 0.9518072289156626
+recall_pituitary: 0.9656488549618321
+
+TOP 10 PROBABILITY DIFFERENCES
+                                        path true_class  max_probability_difference reference_class current_class  reference_tumor_probability  current_tumor_probability  multiclass_mismatch  binary_mismatch  outside_tolerance
+Validation/meningioma/Training_Tr-me_364.jpg meningioma                2.978592e-08          glioma        glioma                     0.999911                   0.999911                False            False              False
+     Validation/glioma/Testing_Te-gl_324.jpg     glioma                2.977982e-08          glioma        glioma                     0.999999                   0.999999                False            False              False
+   Validation/notumor/Training_Tr-no_478.jpg    notumor                2.975922e-08         notumor       notumor                     0.000357                   0.000357                False            False              False
+     Validation/glioma/Training_Tr-gl_53.jpg     glioma                2.975845e-08          glioma        glioma                     0.999996                   0.999996                False            False              False
+Validation/pituitary/Training_Tr-pi_1164.jpg  pituitary                2.966003e-08       pituitary     pituitary                     1.000000                   1.000000                False            False              False
+   Validation/pituitary/Testing_Te-pi_63.jpg  pituitary                2.958984e-08       pituitary     pituitary                     0.942865                   0.942865                False            False              False
+   Validation/notumor/Training_Tr-no_537.jpg    notumor                2.957993e-08         notumor       notumor                     0.000231                   0.000231                False            False              False
+Validation/meningioma/Training_Tr-me_118.jpg meningioma                2.944565e-08      meningioma    meningioma                     0.992421                   0.992421                False            False              False
+   Validation/glioma/Training_Tr-gl_1304.jpg     glioma                2.940216e-08          glioma        glioma                     0.999972                   0.999972                False            False              False
+  Validation/notumor/Training_Tr-no_1213.jpg    notumor                2.939453e-08         notumor       notumor                     0.000008                   0.000008                False            False              False
+
+CHANGED CLASSIFICATIONS
+No classification changes.
+============================================================
+Baseline verification: PASSED
+R0_Baseline               Multi BA: 92.87% Binary BA: 96.78% FN:   6 Time: 8.4s
+R1_Mild_Blur              Multi BA: 92.76% Binary BA: 97.38% FN:   6 Time: 3.6s
+R2_Moderate_Blur          Multi BA: 89.92% Binary BA: 97.10% FN:  13 Time: 3.7s
+R3_Low_Brightness         Multi BA: 90.12% Binary BA: 96.17% FN:   6 Time: 3.8s
+R4_High_Brightness        Multi BA: 92.50% Binary BA: 98.11% FN:   7 Time: 3.5s
+R5_Low_Contrast           Multi BA: 90.74% Binary BA: 96.38% FN:   6 Time: 4.3s
+R6_High_Contrast          Multi BA: 90.47% Binary BA: 97.44% FN:  11 Time: 4.0s
+R7_Gaussian_Noise         Multi BA: 88.35% Binary BA: 95.10% FN:   7 Time: 6.1s
+R8_Low_Resolution         Multi BA: 90.73% Binary BA: 97.24% FN:  11 Time: 3.3s
+R9_JPEG_Compression       Multi BA: 91.77% Binary BA: 97.31% FN:  10 Time: 4.1s
+R10_Border_Masking        Multi BA: 91.28% Binary BA: 97.91% FN:   7 Time: 3.5s
+R11_Combined              Multi BA: 90.84% Binary BA: 95.11% FN:   4 Time: 9.6s
+
+============================================================
+P2_Normalization
+============================================================
+Baseline mean probability difference: 2.54155125574361e-09
+Baseline maximum probability difference: 2.966461176701074e-08
+
+============================================================
+DETAILED BASELINE DIAGNOSTICS
+============================================================
+Pipeline: P2_Normalization
+Total images: 977
+Probability verification: True
+Probability values outside tolerance: 0
+Images outside tolerance: 0
+Multiclass prediction mismatches: 0
+Binary prediction mismatches: 0
+Mean absolute difference: 2.54155125574361e-09
+Median absolute difference: 8.268609660356564e-13
+95th percentile: 1.9750938418106027e-08
+99th percentile: 2.7939193757431365e-08
+Maximum absolute difference: 2.966461176701074e-08
+Model compute dtype: float32
+Global precision policy: <DTypePolicy "float32">
+
+BASELINE METRICS
+multiclass_accuracy: 0.9416581371545547
+multiclass_balanced_accuracy: 0.9399640569320599
+multiclass_macro_f1: 0.9397590392939993
+binary_accuracy: 0.9795291709314228
+binary_balanced_accuracy: 0.9651242331965224
+binary_macro_f1: 0.9726118792119398
+binary_roc_auc: 0.9963369963369964
+sensitivity: 0.9945054945054945
+specificity: 0.9357429718875502
+false_negatives: 4
+false_positives: 16
+recall_glioma: 0.9407114624505929
+recall_meningioma: 0.9061032863849765
+recall_notumor: 0.9397590361445783
+recall_pituitary: 0.9732824427480916
+
+TOP 10 PROBABILITY DIFFERENCES
+                                        path true_class  max_probability_difference reference_class current_class  reference_tumor_probability  current_tumor_probability  multiclass_mismatch  binary_mismatch  outside_tolerance
+   Validation/notumor/Training_Tr-no_185.jpg    notumor                2.966461e-08         notumor       notumor                     0.030039                   0.030039                False            False              False
+  Validation/pituitary/Testing_Te-pi_304.jpg  pituitary                2.966003e-08       pituitary     pituitary                     1.000000                   1.000000                False            False              False
+Validation/meningioma/Training_Tr-me_312.jpg meningioma                2.960968e-08      meningioma    meningioma                     1.000000                   1.000000                False            False              False
+   Validation/glioma/Training_Tr-gl_1231.jpg     glioma                2.939682e-08          glioma        glioma                     0.999829                   0.999829                False            False              False
+Validation/meningioma/Training_Tr-me_355.jpg meningioma                2.935638e-08      meningioma    meningioma                     1.000000                   1.000000                False            False              False
+ Validation/pituitary/Training_Tr-pi_617.jpg  pituitary                2.935028e-08       pituitary     pituitary                     1.000000                   1.000000                False            False              False
+ Validation/pituitary/Training_Tr-pi_575.jpg  pituitary                2.931061e-08       pituitary     pituitary                     0.999988                   0.999988                False            False              False
+    Validation/glioma/Training_Tr-gl_143.jpg     glioma                2.930603e-08          glioma        glioma                     1.000000                   1.000000                False            False              False
+    Validation/glioma/Training_Tr-gl_626.jpg     glioma                2.924194e-08          glioma        glioma                     0.999393                   0.999393                False            False              False
+Validation/meningioma/Training_Tr-me_478.jpg meningioma                2.907181e-08          glioma        glioma                     0.997063                   0.997063                False            False              False
+
+CHANGED CLASSIFICATIONS
+No classification changes.
+============================================================
+Baseline verification: PASSED
+R0_Baseline               Multi BA: 94.00% Binary BA: 96.51% FN:   4 Time: 6.2s
+R1_Mild_Blur              Multi BA: 93.97% Binary BA: 97.32% FN:   4 Time: 4.4s
+R2_Moderate_Blur          Multi BA: 90.27% Binary BA: 96.83% FN:  11 Time: 3.9s
+R3_Low_Brightness         Multi BA: 93.62% Binary BA: 96.31% FN:   4 Time: 3.6s
+R4_High_Brightness        Multi BA: 94.03% Binary BA: 96.71% FN:   4 Time: 4.0s
+R5_Low_Contrast           Multi BA: 92.66% Binary BA: 95.97% FN:   6 Time: 4.8s
+R6_High_Contrast          Multi BA: 92.12% Binary BA: 97.11% FN:   4 Time: 4.4s
+R7_Gaussian_Noise         Multi BA: 90.69% Binary BA: 94.57% FN:   3 Time: 7.2s
+R8_Low_Resolution         Multi BA: 91.52% Binary BA: 97.24% FN:   8 Time: 3.6s
+R9_JPEG_Compression       Multi BA: 92.57% Binary BA: 97.31% FN:   7 Time: 4.0s
+R10_Border_Masking        Multi BA: 93.14% Binary BA: 98.04% FN:   8 Time: 3.8s
+R11_Combined              Multi BA: 92.47% Binary BA: 95.38% FN:   3 Time: 10.7s
+
+============================================================
+P3_CLAHE
+============================================================
+Baseline mean probability difference: 2.7074999529439135e-09
+Baseline maximum probability difference: 2.9772949217132805e-08
+
+============================================================
+DETAILED BASELINE DIAGNOSTICS
+============================================================
+Pipeline: P3_CLAHE
+Total images: 977
+Probability verification: True
+Probability values outside tolerance: 0
+Images outside tolerance: 0
+Multiclass prediction mismatches: 0
+Binary prediction mismatches: 0
+Mean absolute difference: 2.7074999529439135e-09
+Median absolute difference: 3.4435946458179385e-12
+95th percentile: 1.9547386181928374e-08
+99th percentile: 2.7680541941910164e-08
+Maximum absolute difference: 2.9772949217132805e-08
+Model compute dtype: float32
+Global precision policy: <DTypePolicy "float32">
+
+BASELINE METRICS
+multiclass_accuracy: 0.9344933469805528
+multiclass_balanced_accuracy: 0.9337373397688788
+multiclass_macro_f1: 0.9326662776319069
+binary_accuracy: 0.9764585465711362
+binary_balanced_accuracy: 0.9657062315194845
+binary_macro_f1: 0.9688021069788816
+binary_roc_auc: 0.9968224546537799
+sensitivity: 0.9876373626373627
+specificity: 0.9437751004016064
+false_negatives: 9
+false_positives: 14
+recall_glioma: 0.9051383399209486
+recall_meningioma: 0.92018779342723
+recall_notumor: 0.9477911646586346
+recall_pituitary: 0.9618320610687023
+
+TOP 10 PROBABILITY DIFFERENCES
+                                        path true_class  max_probability_difference reference_class current_class  reference_tumor_probability  current_tumor_probability  multiclass_mismatch  binary_mismatch  outside_tolerance
+  Validation/pituitary/Testing_Te-pi_196.jpg  pituitary                2.977295e-08       pituitary     pituitary                     0.999999                   0.999999                False            False              False
+Validation/meningioma/Training_Tr-me_477.jpg meningioma                2.973251e-08      meningioma    meningioma                     0.999788                   0.999788                False            False              False
+  Validation/notumor/Training_Tr-no_1208.jpg    notumor                2.971497e-08         notumor       notumor                     0.000378                   0.000378                False            False              False
+Validation/pituitary/Training_Tr-pi_1321.jpg  pituitary                2.968521e-08       pituitary     pituitary                     0.999999                   0.999999                False            False              False
+Validation/meningioma/Training_Tr-me_582.jpg meningioma                2.967987e-08      meningioma    meningioma                     0.999985                   0.999985                False            False              False
+  Validation/notumor/Training_Tr-no_1197.jpg    notumor                2.963867e-08         notumor       notumor                     0.326923                   0.326923                False            False              False
+  Validation/meningioma/Testing_Te-me_93.jpg meningioma                2.939529e-08      meningioma    meningioma                     0.997581                   0.997581                False            False              False
+Validation/meningioma/Training_Tr-me_786.jpg meningioma                2.938309e-08      meningioma    meningioma                     1.000000                   1.000000                False            False              False
+     Validation/glioma/Testing_Te-gl_157.jpg     glioma                2.929764e-08          glioma        glioma                     0.999990                   0.999990                False            False              False
+ Validation/pituitary/Training_Tr-pi_268.jpg  pituitary                2.926483e-08       pituitary     pituitary                     0.999953                   0.999953                False            False              False
+
+CHANGED CLASSIFICATIONS
+No classification changes.
+============================================================
+Baseline verification: PASSED
+R0_Baseline               Multi BA: 93.37% Binary BA: 96.57% FN:   9 Time: 7.5s
+R1_Mild_Blur              Multi BA: 92.80% Binary BA: 96.77% FN:   9 Time: 4.4s
+R2_Moderate_Blur          Multi BA: 90.91% Binary BA: 97.17% FN:   9 Time: 4.2s
+R3_Low_Brightness         Multi BA: 92.42% Binary BA: 96.04% FN:   8 Time: 4.2s
+R4_High_Brightness        Multi BA: 92.79% Binary BA: 96.97% FN:   9 Time: 4.4s
+R5_Low_Contrast           Multi BA: 92.62% Binary BA: 96.31% FN:   7 Time: 5.0s
+R6_High_Contrast          Multi BA: 90.94% Binary BA: 96.82% FN:  17 Time: 5.4s
+R7_Gaussian_Noise         Multi BA: 88.81% Binary BA: 95.37% FN:   6 Time: 9.9s
+R8_Low_Resolution         Multi BA: 92.02% Binary BA: 97.04% FN:   8 Time: 4.2s
+R9_JPEG_Compression       Multi BA: 90.12% Binary BA: 97.57% FN:  12 Time: 5.1s
+R10_Border_Masking        Multi BA: 91.71% Binary BA: 97.04% FN:   8 Time: 4.6s
+R11_Combined              Multi BA: 91.24% Binary BA: 95.91% FN:   4 Time: 8.9s
+
+ROBUSTNESS SUMMARY
+        pipeline  mean_multiclass_ba  worst_multiclass_ba  mean_binary_ba  worst_binary_ba  mean_sensitivity  worst_sensitivity  mean_multiclass_drop_pp  mean_binary_drop_pp  worst_false_negatives  mean_prediction_flip_rate  worst_new_false_negatives
+       P1_Resize              0.9086               0.8835          0.9684           0.9510            0.9890             0.9821                   2.0034              -0.0634                     13                     0.0472                          7
+P2_Normalization              0.9246               0.9027          0.9662           0.9457            0.9923             0.9849                   1.5363              -0.1067                     11                     0.0357                          7
+        P3_CLAHE              0.9149               0.8881          0.9664           0.9537            0.9879             0.9766                   1.8839              -0.0673                     17                     0.0432                         10
+
+============================================================
+CNN ROBUSTNESS AUDIT COMPLETED
+============================================================
+Reports saved to: /home/shivani_desai/brainvita/results/cnn_robustness_audit
+Testing partition was not accessed.
+No dataset images were modified.
+No existing models were modified.
+No models were trained.

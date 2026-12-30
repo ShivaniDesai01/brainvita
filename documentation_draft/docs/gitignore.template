@@ -1,0 +1,30 @@
+# Suggested starting point. Review and merge into the project's existing
+# .gitignore, if any. Do not overwrite or assume this protects tracked files.
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite3
+*.db
+*.log
+*.keras
+*.h5
+*.ckpt
+*.zip
+*.tar
+*.tar.gz
+/reconstructed_dataset/
+/dataset/
+/datasets/
+/cleaned_dataset/
+/data/
+/model/
+/models/
+/results/
+/requirements-lock.local.txt
+# Add exact original dataset directory name after inspecting the project.
+# Include only separately reviewed aggregate results in the public repository.

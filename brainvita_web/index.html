@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#242039">
+<title>BrainVita · MRI research workspace</title>
+<link rel="stylesheet" href="/style.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar">
+  <a class="brand" href="#home"><span class="logo" aria-hidden="true">bv<span>.</span></span><span>BrainVita<small>MRI research workspace</small></span></a>
+  <nav aria-label="Main navigation">
+    <a href="#home" data-page="home"><span class="nav-icon">⌂</span> Overview</a>
+    <a href="#scan" data-page="scan"><span class="nav-icon">⊕</span> New scan</a>
+    <a href="#records" data-page="records"><span class="nav-icon">▤</span> Saved records</a>
+  </nav>
+  <div class="sidebar-bottom"><div class="status-dot" id="status-dot"></div><div><b id="engine-status">Connecting…</b><small id="engine-name">Local inference engine</small></div></div>
+</aside>
+<main>
+  <header><div class="breadcrumb">BrainVita <span>/</span> <span id="breadcrumb">Overview</span></div><span class="pill"><span class="tiny-dot"></span> Research use only</span></header>
+  <div class="content">
+  <section id="home" class="page">
+    <div class="hero">
+      <div class="hero-copy"><p class="eyebrow">BRAIN MRI CLASSIFICATION</p><h1>Investigate MRI images<br>with BrainVita.</h1><p>A local AI research workspace for exploring tumor classification, calibrated model scores and visual attribution.</p><a href="#scan" class="primary">Start a new scan <span>→</span></a></div>
+      <div class="hero-art" aria-hidden="true"><div class="orbit o1"></div><div class="orbit o2"></div><div class="orbit o3"></div><div class="core"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="art-tag">224 × 224<span>MODEL INPUT</span></div></div>
+    </div>
+    <div class="section-heading"><div><h2>Internal held-out evaluation</h2><p>974 images · 861 candidate groups · locked E1 model</p></div></div>
+    <div class="metric-grid">
+      <article class="metric"><span>Binary accuracy</span><strong>95.89<small>%</small></strong><p>Image-level classification</p></article>
+      <article class="metric"><span>Sensitivity</span><strong>98.76<small>%</small></strong><p>9 missed tumor images</p></article>
+      <article class="metric"><span>Specificity</span><strong>87.50<small>%</small></strong><p>31 false positives</p></article>
+      <article class="metric"><span>Four-class accuracy</span><strong>90.86<small>%</small></strong><p>Thresholded decisions</p></article>
+    </div>
+    <div class="home-grid">
+      <article class="panel"><h2>What BrainVita predicts</h2><p>Four dataset labels from one image, using the locked binary-first decision policy.</p><div class="class-grid"><div><i class="class-dot c1"></i>Glioma</div><div><i class="class-dot c2"></i>Meningioma</div><div><i class="class-dot c3"></i>Pituitary</div><div><i class="class-dot c4"></i>No tumor</div></div></article>
+      <article class="panel"><h2>Know the limitations</h2><p>This is an educational research prototype. It cannot establish whether a tumor is malignant or benign, verify MRI modality, or rule out disease. Internal results do not establish clinical performance.</p><p class="muted">Do not use it for medical decisions or enter identifiable patient information.</p></article>
+    </div>
+  </section>
+  <section id="scan" class="page" hidden>
+    <div class="page-heading"><div><h1>New scan</h1><p>Upload one JPEG or PNG image to run the locked model.</p></div><button id="reset" class="secondary">Reset scan</button></div>
+    <div class="scan-grid">
+      <article class="panel upload-panel">
+        <h2>Input image</h2>
+        <div class="upload-zone" id="drop-zone">
+          <div id="upload-placeholder" class="upload-placeholder"><div class="upload-symbol" aria-hidden="true">↑</div><h3>Drop an image here</h3><p>Or browse files, or paste from your clipboard.</p><button class="secondary" id="choose">Browse files</button><small>JPEG / PNG · maximum 16 MiB</small></div>
+          <div id="preview-wrap" hidden><img id="input-preview" alt="Selected input image"><button id="replace" class="secondary">Choose another image</button></div>
+          <input id="file" type="file" accept=".jpg,.jpeg,.png,image/jpeg,image/png" hidden>
+        </div>
+        <div id="file-info" class="file-info" hidden></div>
+        <label class="check-row"><input type="checkbox" id="explain" checked><span><b>Generate visual attribution</b><small>Include Grad-CAM and preprocessed preview</small></span></label>
+        <button class="primary wide" id="scan-button" disabled>Run scan <span>→</span></button>
+        <p class="message" id="scan-message" role="status" aria-live="polite"></p>
+      </article>
+      <article class="panel result-panel">
+        <div class="result-heading"><h2>Model result</h2><span id="result-status" class="neutral-badge">Awaiting image</span></div>
+        <div id="empty-result" class="empty-result"><div class="empty-icon">◎</div><h3>No result yet</h3><p>Choose an image and run a scan to see the model prediction and calibrated scores.</p></div>
+        <div id="result" hidden>
+          <div class="prediction-block"><span id="tumor-signal"></span><h3 id="predicted-class"></h3><div class="score"><strong id="tumor-score"></strong><span>Calibrated tumor score</span></div><p id="decision-note"></p></div>
+          <div class="probability-heading"><h3>Calibrated class probabilities</h3><p>Decision uses the locked binary-first policy, not class argmax.</p></div><div id="bars"></div>
+          <div id="result-meta" class="result-meta"></div><div id="warnings" class="warnings"></div>
+        </div>
+        <button id="save-button" class="primary wide" disabled>Save result to records</button>
+        <p class="small muted">Only result metadata and a case label are saved. No images are stored by the records feature.</p>
+      </article>
+    </div>
+    <article id="explanation-panel" class="panel explanation-panel" hidden>
+      <h2>Visual attribution</h2><p>Positive coarse Grad-CAM activation, independently normalized. These maps are not tumor boundaries or validated localization.</p><div id="heatmaps" class="heatmaps"></div><p id="map-note" class="small muted"></p>
+    </article>
+  </section>
+  <section id="records" class="page" hidden>
+    <div class="page-heading"><div><h1>Saved records</h1><p>Results explicitly saved on this computer.</p></div><a href="#scan" class="primary">New scan <span>+</span></a></div>
+    <article class="panel records-panel"><div class="result-heading"><h2>Previous scans</h2><span id="record-count" class="neutral-badge">0 records</span></div>
+      <div class="table-scroll"><table><thead><tr><th>Scan ID</th><th>Case label</th><th>Saved at</th><th>Model decision</th><th>Predicted class</th><th>Tumor score</th><th><span class="sr-only">Actions</span></th></tr></thead><tbody id="record-body"></tbody></table></div>
+      <p id="empty-records" class="empty-records">No saved scans yet. Run a scan and choose Save result.</p><p id="records-message" class="message" role="status" aria-live="polite"></p>
+    </article><p class="small muted">Keep records pseudonymous. These are research outputs, not medical records. You can delete a saved result at any time.</p>
+  </section>
+  <footer>BrainVita · Educational research prototype <span>Not a medical diagnosis or a substitute for professional evaluation.</span></footer>
+  </div>
+</main>
+</div>
+<dialog id="save-dialog"><form id="save-form"><h2>Save this scan</h2><p>Use a pseudonymous case label, not a patient name. Only the prediction metadata will be stored locally.</p><label for="case-label">Case label</label><input type="text" id="case-label" required maxlength="64" placeholder="e.g. Demo-001" autocomplete="off"><p id="save-error" class="message" role="alert"></p><div class="dialog-actions"><button type="button" class="secondary" id="cancel-save">Cancel</button><button type="submit" class="primary" id="confirm-save">Save record</button></div></form></dialog>
+</body></html>

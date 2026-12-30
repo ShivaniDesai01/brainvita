@@ -1,0 +1,14 @@
+{
+    "model_file": "brain_tumor_finetuned.keras",
+    "tumor_threshold": 0.5700000000000001,
+    "validation_sensitivity": 0.992583436341162,
+    "validation_specificity": 0.9800796812749004,
+    "validation_accuracy": 0.9113207547169812,
+    "validation_macro_f1": 0.9101376296170716,
+    "false_negatives": 6,
+    "false_positives": 5,
+    "targets_satisfied": true,
+    "selection_dataset": "Validation",
+    "clinical_use": false,
+    "status": "Experimental targets satisfied"
+}

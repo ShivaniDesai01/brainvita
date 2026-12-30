@@ -1,0 +1,16 @@
+Loading and verifying locked BrainVita backend...
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1798440703.348194  113062 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1798440703.402314  113062 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI AVX_VNNI_INT8 AVX_NE_CONVERT FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1798440705.648512  113062 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+W0000 00:00:1798440709.287317  113062 gpu_device.cc:2453] TensorFlow was not built with CUDA kernel binaries compatible with compute capability 12.0a. CUDA kernels will be jit-compiled from PTX, which could take 30 minutes or longer.
+W0000 00:00:1798440709.310382  113062 gpu_device.cc:2453] TensorFlow was not built with CUDA kernel binaries compatible with compute capability 12.0a. CUDA kernels will be jit-compiled from PTX, which could take 30 minutes or longer.
+I0000 00:00:1798440709.819590  113062 gpu_device.cc:2036] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 13159 MB memory:  -> device: 0, name: NVIDIA GeForce RTX 5080 Laptop GPU, pci bus id: 0000:01:00.0, compute capability: 12.0a
+BRAINVITA BACKEND: locked model loaded and verified.
+BrainVita is ready: http://127.0.0.1:8765/
+Local research demonstration only. Press Ctrl+C to stop.
+I0000 00:00:1798440716.418456  113199 cuda_dnn.cc:442] Loaded cuDNN version 92900
+Backbone: efficientnetb0 Target activation: top_activation Shape: (None, 7, 7, 1280)
+Head: global_average_pooling2d -> dropout -> dense

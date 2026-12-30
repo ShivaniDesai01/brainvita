@@ -1,0 +1,16 @@
+BRAINVITA DATASET QUALITY REPORT
+
+Total images: 6878
+Valid images: 6878
+Corrupted images: 0
+Duplicate groups: 0
+Leakage groups: 0
+Label conflicts: 0
+
+CORRUPTED IMAGES
+
+DUPLICATE IMAGE GROUPS
+
+TRAINING-TESTING LEAKAGE
+
+CONFLICTING LABELS

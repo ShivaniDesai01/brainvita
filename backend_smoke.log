@@ -1,0 +1,56 @@
+Reject empty_file                : PASS
+Reject unsupported_format        : PASS
+Reject file_too_large            : PASS
+Reject unsupported_format        : PASS
+Reject unsupported_format        : PASS
+Reject corrupt_image             : PASS
+Reject corrupt_image             : PASS
+Reject image_too_small           : PASS
+Reject image_too_large           : PASS
+Reject unsupported_bit_depth     : PASS
+Reject unsupported_color_mode    : PASS
+Reject unsupported_color_mode    : PASS
+Accept JPEG L  : PASS
+Accept JPEG RGB: PASS
+Accept PNG  L  : PASS
+Accept PNG  RGB: PASS
+INPUT VALIDATION TESTS: PASSED (16 encoded-file checks)
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1798438168.430547  110469 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1798438168.758055  110469 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI AVX_VNNI_INT8 AVX_NE_CONVERT FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1798438171.685425  110469 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+W0000 00:00:1798438176.665585  110469 gpu_device.cc:2453] TensorFlow was not built with CUDA kernel binaries compatible with compute capability 12.0a. CUDA kernels will be jit-compiled from PTX, which could take 30 minutes or longer.
+W0000 00:00:1798438176.729042  110469 gpu_device.cc:2453] TensorFlow was not built with CUDA kernel binaries compatible with compute capability 12.0a. CUDA kernels will be jit-compiled from PTX, which could take 30 minutes or longer.
+I0000 00:00:1798438177.053042  110469 gpu_device.cc:2036] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 13159 MB memory:  -> device: 0, name: NVIDIA GeForce RTX 5080 Laptop GPU, pci bus id: 0000:01:00.0, compute capability: 12.0a
+BRAINVITA BACKEND: locked model loaded and verified.
+I0000 00:00:1798438181.343183  110646 cuda_dnn.cc:442] Loaded cuDNN version 92900
+Backbone: efficientnetb0 Target activation: top_activation Shape: (None, 7, 7, 1280)
+Head: global_average_pooling2d -> dropout -> dense
+false_negative         | notumor    | raw diff=7.35e-10 | cal diff=3.83e-10 | PASS
+correct_glioma         | glioma     | raw diff=5.81e-12 | cal diff=1.52e-11 | PASS
+correct_meningioma     | meningioma | raw diff=1.02e-11 | cal diff=2.46e-11 | PASS
+correct_notumor        | notumor    | raw diff=2.27e-10 | cal diff=3.94e-10 | PASS
+correct_pituitary      | pituitary  | raw diff=1.03e-11 | cal diff=4.02e-11 | PASS
+Repeated request / optional output / invalid-content rejection: PASS
+=================================================================
+BACKEND SMOKE TEST: PASSED
+{
+  "status": "PASSED",
+  "scope": "validation-only backend smoke test",
+  "validation_images": 5,
+  "encoded_input_tests": 16,
+  "decision_mismatches": 0,
+  "max_raw_probability_difference": 7.353790909547797e-10,
+  "max_calibrated_probability_difference": 3.943936063149911e-10,
+  "max_gradient_graph_difference": 0.0,
+  "repeat_request_match": true,
+  "optional_output_verified": true,
+  "rejection_tests_verified": true,
+  "configuration_sha256": "57250a3c55b528f9364a8fbd4160da9510e50106d92c226f562abae14b5fa8c1",
+  "testing_partition_accessed": false
+}
+Reports saved to: /home/shivani_desai/brainvita/results/backend_verification/run_20261228_060957_310219
+No dataset or model modifications. No training. Testing partition not accessed.
+=================================================================
